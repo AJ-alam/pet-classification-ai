@@ -23,7 +23,7 @@ import sys
 
 # Import from training script
 sys.path.append(os.path.dirname(__file__))
-from advanced_pet_classifier import PetDataset, get_model
+from train import PetDataset, get_model
 
 # Set style
 sns.set_style("whitegrid")

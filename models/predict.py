@@ -13,7 +13,7 @@ import pandas as pd
 
 # Add parent directory to path
 sys.path.append(os.path.dirname(__file__))
-from advanced_pet_classifier import get_model
+from train import get_model
 
 
 def load_model(model_path, model_name='resnet50', num_classes=74):
