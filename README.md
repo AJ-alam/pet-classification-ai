@@ -34,18 +34,19 @@ This project implements an advanced computer vision system capable of classifyin
 ## 📁 Project Structure
 
 ```
-archive (2)/
+pet-classification-ai/
 ├── models/
-│   ├── advanced_pet_classifier.py    # Main training script with transfer learning
-│   ├── model_comparison.py           # Compare different architectures
-│   └── evaluate_model.py             # Comprehensive evaluation
+│   ├── train.py                 # Main training script with transfer learning
+│   ├── evaluate.py              # Comprehensive model evaluation
+│   ├── compare.py               # Compare different architectures
+│   └── predict.py               # Quick inference on single images
 ├── web_app/
-│   ├── app.py                        # Flask backend
+│   ├── app.py                   # Flask backend API
 │   ├── static/
-│   │   ├── css/style.css            # Modern UI styling
-│   │   └── js/main.js               # Frontend logic
+│   │   ├── css/style.css       # Modern UI styling
+│   │   └── js/main.js          # Frontend logic
 │   └── templates/
-│       └── index.html               # Web interface
+│       └── index.html          # Web interface
 ├── notebooks/
 │   ├── exploratory_analysis.ipynb   # Data exploration
 │   └── model_visualization.ipynb    # Results visualization
@@ -75,10 +76,10 @@ pip install -r requirements.txt
 
 ```bash
 # Train with transfer learning (recommended)
-python models/advanced_pet_classifier.py --model resnet50 --epochs 50 --batch-size 32
+python models/train.py --model resnet50 --epochs 30 --batch-size 32
 
 # Train custom CNN from scratch
-python models/advanced_pet_classifier.py --model custom --epochs 100 --batch-size 64
+python models/train.py --model custom --epochs 50 --batch-size 64
 ```
 
 ### Running the Web Application
